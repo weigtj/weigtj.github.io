@@ -150,8 +150,9 @@ h1 { margin: 0.6rem 0 0.5rem; font: 700 clamp(3.1rem, 6vw, 5rem)/1.14 var(--seri
 @media (max-width: 600px) {
   :root { scroll-padding-top: 7.5rem; }
   .site-header { flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 0.15rem; padding-block: 0.4rem; }
-  .site-links { max-width: 100%; flex-wrap: wrap; gap: 0 clamp(0.5rem, 2.8vw, 0.82rem); }
-  .site-links a { padding-block: 0.25rem; }
+  .site-links { width: 100%; flex-wrap: nowrap; justify-content: space-between; gap: 0 0.25rem; overflow-x: auto; }
+  .site-links a { flex: none; padding-block: 0.25rem; }
+  .site-links a:focus-visible { outline-offset: -2px; }
 }
 
 @media (max-width: 480px) {
