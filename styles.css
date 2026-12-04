@@ -98,6 +98,16 @@ h1 { margin: 0.6rem 0 0.5rem; font: 700 clamp(3.1rem, 6vw, 5rem)/1.14 var(--seri
 .publications .paper-authors strong { color: var(--green); }
 .publications .paper-details a { overflow-wrap: anywhere; }
 .publications cite { font-style: normal; }
+.award-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14.5rem), 1fr)); align-items: stretch; gap: 1rem; margin-bottom: 1.5rem; }
+.award-photo { min-width: 0; margin: 0; border: 1px solid var(--line); border-radius: 4px; background: #f3f4eb; }
+.award-photo a { display: block; cursor: zoom-in; }
+.award-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px 3px 0 0; }
+.award-photo figcaption { padding: 0.8rem 1rem 1rem; }
+.award-photo h3 { margin: 0.18rem 0 0.35rem; font-size: 1.0625rem; line-height: 1.55; }
+.award-description { color: var(--muted); }
+.award-photo h3 span, .award-description span, .award-members span { white-space: nowrap; }
+.award-members { margin-top: 0.6rem; border-top: 1px solid var(--line); padding-top: 0.5rem; color: var(--muted); font-size: 0.875rem; }
+.award-members strong { color: var(--green); font-weight: 600; }
 .contact-card { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem 1rem; padding: 1rem 1.15rem; border: 1px solid var(--line); border-radius: 4px; background: #eef0e6; }
 .contact-card h3 { font-size: 1.0625rem; }
 .contact-card p { color: var(--muted); }
@@ -133,6 +143,7 @@ h1 { margin: 0.6rem 0 0.5rem; font: 700 clamp(3.1rem, 6vw, 5rem)/1.14 var(--seri
   .lead { margin-top: 0.75rem; }
   .actions { margin-top: 1.2rem; }
   .section { margin-top: 2.65rem; }
+  .award-photos { grid-template-columns: 1fr; }
   .site-footer { margin-top: 3rem; }
 }
 
